@@ -1,0 +1,39 @@
+name: seguri
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  another_telephony: ^0.4.1
+  cached_network_image: ^3.4.1
+  firebase_auth: ^6.1.2
+  firebase_core: ^4.2.1
+  flutter:
+    sdk: flutter
+  flutter_background_service: ^5.1.0
+  flutter_local_notifications: ^19.5.0
+  flutter_svg: ^2.2.3
+  google_generative_ai: ^0.4.7
+  notification_listener_service: ^0.3.5
+  path_provider: ^2.1.5
+  permission_handler: ^12.0.1
+  shared_preferences: ^2.5.3
+  shimmer: ^3.0.0
+  tflite_flutter: ^0.12.1
+  url_launcher: ^6.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
+    - assets/tflite/model.tflite
+    - assets/tflite/vocab.txt
+

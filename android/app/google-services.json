@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "828969327072",
+    "project_id": "seguri-32e95",
+    "storage_bucket": "seguri-32e95.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:828969327072:android:78b0af6f1dd94ed46b3385",
+        "android_client_info": {
+          "package_name": "com.example.seguri"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-ZHyIsFzHMtm-1VcJr9PU5OsQY3bBUC8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
