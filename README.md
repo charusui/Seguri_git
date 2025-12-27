@@ -122,3 +122,31 @@ Seguri bridges this gap. We are not just protecting devices; we are protecting d
 * **AI Engine (Local):** TensorFlow Lite
 * **AI Engine (Cloud):** Gemini AI API
 * **Local Storage:** Shared Preferences
+
+---
+
+## 📸 App Previews
+
+<p align="center">
+  <i>A visual tour of Seguri's interface and features</i>
+</p>
+
+| **1. Getting Started** | **2. Account Setup** | **3. Regional Context** |
+|:---:|:---:|:---:|
+| <img src="assets/screenshots/Start.JPG" width="250" /> | <img src="assets/screenshots/SignUp.JPG" width="250" /> | <img src="assets/screenshots/CountrySelect.JPG" width="250" /> |
+
+| **4. Home Dashboard** | **5. Manual Scanner** | **6. Threat Explanation** |
+|:---:|:---:|:---:|
+| <img src="assets/screenshots/Home.JPG" width="250" /> | <img src="assets/screenshots/ManualScan.JPG" width="250" /> | <img src="assets/screenshots/Explanation.JPG" width="250" /> |
+
+| **7. Scam First Aid** | **8. Safety Affirmation** | **9. Utility Tools** |
+|:---:|:---:|:---:|
+| <img src="assets/screenshots/FirstAid.JPG" width="250" /> | <img src="assets/screenshots/Reassure.JPG" width="250" /> | <img src="assets/screenshots/Tools.JPG" width="250" /> |
+
+| **10. AI Chatbot** | **11. Quick Questions** | **12. Cyber News** |
+|:---:|:---:|:---:|
+| <img src="assets/screenshots/ChatPreview.JPG" width="250" /> | <img src="assets/screenshots/ChatPresets.JPG" width="250" /> | <img src="assets/screenshots/News.JPG" width="250" /> |
+
+| **13. Evidence Log** | **14. Settings** |  |
+|:---:|:---:|:---:|
+| <img src="assets/screenshots/History.JPG" width="250" /> | <img src="assets/screenshots/Settings.JPG" width="250" /> |  |
