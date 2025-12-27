@@ -1,81 +1,124 @@
+<p align="center">
+  <h1 align="center">🛡️ Seguri: The Hybrid-AI Security Suite</h1>
+  <p align="center"><i>A Digital Hand to Hold for the Vulnerable</i></p>
+</p>
 
 ---
 
-# Seguri: A Digital Hand to Hold
+## 📖 About Seguri
 
-### 💡 Inspiration: The Silence After the Scam
+**Seguri** is a privacy-first mobile security application designed to protect the most vulnerable users—the elderly, the non-tech-savvy, and the "digitally invisible"—from digital fraud.
 
-It started on a Tuesday afternoon. One of our team member’s grandmother, Lola Benita, received a text message: *"Your National ID registration is incomplete. Reply now to avoid pension suspension."*
+While the tech industry races to build tools for the savvy and connected, the most vulnerable are often left defenseless. Seguri bridges this gap. It is a **Hybrid-AI Security Suite** that combines an **Offline-First Neural Network** for instant detection with **Accessibility-First Design**.
 
-She panicked. In her confusion, she didn't see the strange number or the typos. She just saw a threat to her livelihood. Within minutes, she had sent her details. By the time we found out, it was too late.
+**Why it matters:** Security is a human right, not a subscription privilege. By removing the barrier of internet connectivity and technical literacy, Seguri restores agency to the vulnerable in developing regions where data is costly and connectivity is scarce.
 
-But the real tragedy wasn’t the lost money; **it was her silence.**
+---
 
-She felt ashamed. She felt that the world was moving forward while she was standing still. We realized that for the elderly and the vulnerable in developing nations like the Philippines, **the internet isn't a tool—it’s a minefield.**
+## 🚀 The 7 Core Pillars of Protection
 
-While the tech industry races to build tools for the savvy, the fastest, and the connected, the most vulnerable are being left defenseless. Current security solutions are expensive, rely on constant 5G data, and speak a language our grandparents don't understand. Lola Benita didn't need a complex dashboard; she needed a **panic-proof digital companion**.
+Seguri provides a comprehensive defense system that works 24/7, mostly offline.
 
-That is why we built **Seguri**.
+### 1. 24/7 Active Guard (Offline AI Core) 👁️
+* **What it is:** A background service that never sleeps unless deactivated.
+* **How it works:** Uses **TensorFlow Lite** to intercept incoming messages and notifications from SMS, Messenger, WhatsApp, Viber, and others.
+* **The Edge:** Runs entirely **offline**. It blocks threats in **milliseconds** without needing Wi-Fi or Data, and preserves battery life by sleeping when inactive.
 
-### 🛡️ Project Description
+### 2. Manual Text Scanner (On-Device) 📝
+* **What it is:** A privacy-centric tool for checking suspicious emails or website text.
+* **How it works:** Users paste text manually to be analyzed by the local AI.
+* **Privacy Guarantee:** The analysis happens strictly on the device's **RAM (Volatile Memory)**. The text is analyzed and instantly wiped; it is never uploaded to any server.
 
-**Seguri** is a **Hybrid-AI Security Suite** designed to democratize digital safety. It is a 24/7 digital bodyguard that works completely **offline**, protecting those whom technology has forgotten.
+### 3. Scam "First Aid" Kit (Offline Guide) 🚑
+* **What it is:** A "Digital Paramedic" for when a user panics.
+* **How it works:** An interactive, step-by-step emergency guide available **100% offline**.
+* **Accessibility:** Uses large buttons and reassuring color changes (Orange to Green) to guide the elderly through critical steps like *"Turn off Internet"* or *"Check for Unknown Downloads"* immediately after a hack.
 
-* **What it does:** It provides a comprehensive 6-point defense system.
-1. **Stops the Threat (Active Guard):** Runs silently in the background, instantly intercepting threats from SMS and chat apps (Messenger, WhatsApp) without requiring user intervention.
-2. **Checks the Unknown (Manual Scanner):** A "RAM-Only" tool where users can paste suspicious text. It analyzes content in volatile memory and instantly wipes it, ensuring 100% privacy.
-3. **Calms the Panic (First Aid Kit):** If a user clicks a bad link, this high-contrast interface activates to guide them through emergency steps (like cutting connectivity) using simple, non-technical language.
-4. **Records the Proof (Secure Evidence Log):** Automatically saves a local, read-only history of blocked threats. This allows users to show evidence to family members or authorities without the data ever leaving the device.
-5. **Educates (Hybrid Chatbot):** Answers safety questions instantly, toggling between hardcoded offline logic and Gemini AI depending on internet availability.
-6. **Anticipates (Cybersecurity News Feed):** Uses Google Gemini to fetch real-time updates on local scam trends (e.g., "Sim Registration Scams"), keeping users one step ahead of new tactics.
+### 4. Cybersecurity News Feed (Online Feature) 📰
+* **What it is:** A live dashboard for awareness.
+* **How it works:** When online, it uses **Google Gemini** to fetch real-time updates on the latest scam tactics prevalent in your specific country (e.g., *"Sim Registration Scams"* or *"Holiday Phishing"*).
+* **Benefit:** Keeps the user informed about new threats before they happen.
 
+### 5. Hybrid AI Security Chatbot 🤖
+* **What it is:** An intelligent assistant that adapts to your connectivity.
+* **Offline Mode:** Instantly answers common safety questions using **Offline Ready Questions** (Pre-set logic for fast, hardcoded safety advice).
+* **Online Mode:** Connects to an **LLM (Gemini AI)** for specific, complex inquiries (e.g., *"Is this specific URL format safe?"*).
 
-* **Who it helps:** The "digitally invisible", the elderly, the non-tech-savvy, and low-income users in developing regions where data is costly and connectivity is scarce.
-* **Why it matters:** Security is a human right, not a subscription privilege. By removing the barrier of internet connectivity and technical literacy, we restore agency to the vulnerable.
-* **Measurable Impact:** Seguri reduces threat detection latency from seconds (cloud-based) to **milliseconds** (on-device), consumes **zero mobile data** for core protection, and utilizes a "RAM-only" scanner that ensures **100% data privacy** metrics that matter to users on budget devices.
+### 6. Regional Customization 🌍
+* **What it is:** Context-aware protection engineered for the Global South.
+* **How it works:** The scanning engine automatically loads TFLite weights tailored to the user's region.
+* **The Edge:** Detects cultural nuances that western models miss.
+    * *Example:* Detecting "Taglish" (Tagalog-English) slang scams in the **Philippines** vs. Tax Fraud syntax in the **USA**.
 
-### 🌍 Impact Explanation
+### 7. Secure Evidence Log (Local Storage) 📂
+* **What it is:** A digital paper trail.
+* **How it works:** Automatically saves a history of detected threats and blocked messages using secure local key-value storage.
+* **Benefit:** Provides **read-only Local Storage evidence** that users can show to banks or police authorities if fraud occurs, without the data ever leaving the phone.
 
-We are addressing a critical gap in the cybersecurity landscape: **The Protection of the Underrepresented.**
+---
 
-Most AI security models are trained on Western datasets and English syntax. They fail to detect the nuanced, localized threats affecting the Global South. A scam in the Philippines often uses "Taglish" (a mix of Tagalog and English) or specific cultural pressure points that standard global antiviruses miss.
+## ⚡ Technical Architecture
 
-Seguri bridges this gap. We are not just protecting devices; we are protecting dignity. By designing for the marginalized, those with poor eyesight, low literacy, or limited data plans, we ensure that the digital revolution lifts everyone up, rather than leaving our elders behind.
+### Architecture Summary
 
-### ⚙️ How we built it: The Mathematics of Empathy
+| Feature | Technology | Connectivity | Privacy Status |
+| :--- | :--- | :--- | :--- |
+| **Active Guard** | TFLite + Local Heuristics | 📴 Offline | **100% Private** (On-Device) |
+| **Manual Scanner** | TFLite + Local Heuristics | 📴 Offline | **100% Private** (RAM Only) |
+| **First Aid Kit** | Interactive UI | 📴 Offline | **100% Private** (Embedded) |
+| **Evidence Log** | **Shared Preferences** | 📴 Offline | **100% Private** (Local Storage) |
+| **Chatbot** | Hybrid Logic | 🔄 Hybrid | Common Questions + Gemini AI |
+| **News Feed** | Gemini AI | 📶 Online | Public Data Fetch |
 
-To solve a human problem, we needed a robust technical solution. We adopted a **Privacy-First, Offline-First** architecture.
+### How We Built It: The Logic of Empathy
+To solve a human problem, we adopted a **Privacy-First, Offline-First** architecture.
 
-**1. The Brain (Context-Aware Scanning Engine)**
-We didn't just build a static model; we engineered an engine that understands *where* you are. Using Python and TensorFlow, we trained multiple model weights:
+1.  **The Brain (Context-Aware Scanning Engine):**
+    We trained multiple model weights using Python and TensorFlow.
+    * **Global Layer:** Trained on standard datasets (UCIML) for universal threats.
+    * **Local Layer:** Trained on localized datasets to detect cultural nuances (e.g., local slang).
+2.  **The Logic (Hybrid Detection):**
+    Built with **Flutter**, we defined our detection logic as a gated function that prioritizes human heuristics over raw probability to reduce false positives.
+3.  **The Cloud (Gemini):**
+    We engineered Gemini integration as a strictly optional layer. The core protection remains 100% offline.
 
-* **Global Layer:** Trained on standard datasets (UCIML) to detect universal threats like "Tax Fraud" (common in the USA).
-* **Local Layer:** Trained on localized datasets to detect cultural nuances, such as "Taglish" slang scams.
-* *The Result:* Seguri automatically loads the correct TFLite weights based on location, ensuring high accuracy regardless of dialect.
+---
 
-**2. The Logic (Hybrid Detection System)**
-We built the mobile app using **Flutter**. To ensure we don't block legitimate messages, we defined our detection logic as a gated function that prioritizes human heuristics over raw probability.
+## 🚧 Challenges & Solutions
 
-**3. The Cloud (Gemini)**
-For our Cybersecurity News Feed and complex Chatbot inquiries, we integrated Google Gemini. We engineered this as a strictly optional layer; the core protection and threat detection engine remain 100% offline.
+### The False Positive Paradox
+Early in development, our AI was paranoid. It flagged innocent messages like *"Grandma, I'm coming home, please cook dinner"* as scams because it detected urgency. We learned that training on "Spam Only" datasets destroyed nuance.
 
-### 🚧 Challenges: The False Positive Paradox
+**The Solution:** We rebuilt our dataset to include **"Hard Hams"**—safe messages that *look* like system alerts (e.g., OTPs, battery warnings)—and wrote complex Dart Heuristics to create a "Safety Net." We ensured that connection is never mistaken for corruption.
 
-Our biggest hurdle was teaching a machine to understand love.
-Early in development, our AI was paranoid. It flagged a text saying *"Grandma, I'm coming home, please cook dinner"* as a scam because it detected urgency.
+---
 
-We learned that training on "Spam Only" datasets destroyed the model's nuance. **We had to teach the AI what safety looks like.** We rebuilt our dataset to include **"Hard Hams"**, safe messages that *look* like system alerts (e.g., OTPs, battery warnings), and wrote complex Dart Heuristics to create a "Safety Net." We ensured that connection is never mistaken for corruption.
+## 🏆 Accomplishments
 
-### 🏆 Accomplishments
+* **True Offline Capability:** Successfully optimized a Neural Network to run on budget phones with zero internet latency.
+* **100% Privacy:** Engineered a "RAM Only" Scanner where text is analyzed in volatile memory and instantly wiped.
+* **Inclusive Design:** Replaced technical jargon with empathy. Instead of *"Malicious Payload Detected,"* Seguri says, *"Don't worry, you are safe."*
 
-* **True Offline Capability:** We successfully optimized a Neural Network to run on a budget phone with **zero internet latency**.
-* **100% Privacy:** We engineered a **"RAM Only" Scanner**. Text is analyzed in volatile memory and instantly wiped. No data ever leaves the device.
-* **Inclusive Design:** We replaced technical jargon with empathy. Instead of "Malicious Payload," Seguri says, *"Don't worry, you are safe."*
+---
 
-### 🚀 What's Next
+## 🌍 Impact on the Underrepresented
 
-We are currently scaling our **Regional Customization** engine to support languages beyond English and Tagalog. We are prototyping **Voice-First interaction** powered by Gemini, allowing the blind and illiterate to simply ask, *"Is this safe?"*
+Most AI security models are trained on Western datasets and English syntax. They fail to detect the nuanced, localized threats affecting the Global South.
 
-Technology should be a bridge, not a barrier. We built Seguri to ensure that as the world rushes toward the future, we don't leave the people who built our past behind.
+Seguri bridges this gap. We are not just protecting devices; we are protecting dignity. By designing for the marginalized—those with poor eyesight, low literacy, or limited data plans—we ensure that the digital revolution lifts everyone up, rather than leaving our elders behind.
 
-**Help us make the digital world safe for everyone. Help us protect the Lolas, the Grandmas, and the vulnerable. With Seguri, no one fights alone.**
+---
+
+## 🚀 What's Next
+
+* **Expanded Regional Support:** Scaling the customization engine to support languages beyond English and Tagalog.
+* **Voice-First Interaction:** Prototyping a feature powered by Gemini allowing the blind and illiterate to simply ask, *"Is this safe?"*
+
+---
+
+## 🛠️ Tech Stack
+
+* **Framework:** Flutter (Dart)
+* **AI Engine (Local):** TensorFlow Lite
+* **AI Engine (Cloud):** Gemini AI API
+* **Local Storage:** Shared Preferences
